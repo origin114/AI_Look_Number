@@ -1,0 +1,25 @@
+# Build outputs
+build/
+x64/
+.vs/
+out/
+
+# Generated model file
+model.bin
+
+# User-specific VS files
+*.vcxproj.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Eigen 5 (redundant, using Eigen/ instead)
+eigen-5.0.1/
+
+# MNIST dataset (download separately)
+data/
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
